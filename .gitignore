@@ -1,0 +1,7 @@
+# local ignores - florian-wal8
+.cache/
+Thumbs.db
+.pytest_cache/
+.DS_Store
+node_modules/
+dist/
